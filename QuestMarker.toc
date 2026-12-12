@@ -1,0 +1,4 @@
+## Interface: 16001
+## Title: QuestMarker
+## Notes: Auto-marks quest mobs with Skull
+QuestMarker.lua
