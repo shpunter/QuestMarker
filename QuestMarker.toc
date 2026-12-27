@@ -1,4 +1,4 @@
 ## Interface: 16001
 ## Title: QuestMarker
-## Notes: Auto-marks quest mobs with Skull
+## Notes: Plays a sound and prints a message when you target a mob you still need for a quest
 QuestMarker.lua
